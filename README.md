@@ -34,5 +34,45 @@ Construído com **Java 21**, **Spring Boot**, **Spring Security**,
 - [Decisões técnicas](BLOCO/docs/decisions.md)
 - [Catálogo e importação TACO](BLOCO/docs/taco-import.md)
 
----------------------------------------------------------
-PROJETO EM CONSTRUÇÃO
+**PROJETO EM CONSTRUÇÃO**
+
+---
+
+---
+
+# BLOCO Backend (English)
+
+**The service foundation for a more mindful fitness routine with LifeStyle.**
+
+This repository contains the **BLOCO** backend: the API that supports user
+accounts, profile data, and personal tracking. It is being developed alongside
+the LifeStyle experience, with a focus on evolving safely and not presenting
+estimates as goals or data that is not yet available.
+
+## What the backend provides
+
+- User registration and authentication.
+- Personal profiles with age, gender, height, weight, and activity level.
+- Basal metabolic rate (BMR) calculation and estimated daily energy
+  expenditure for maintenance.
+- Hydration goal settings and daily calorie and water totals.
+- Domain foundations for meals and foods, including support for importing the
+  TACO food catalog.
+
+Estimated energy expenditure is a maintenance estimate, not a consumption
+goal. API endpoints for recording meals and food items are still under
+development.
+
+## Technologies
+
+Built with **Java 21**, **Spring Boot**, **Spring Security**,
+**Spring Data JPA**, and **PostgreSQL**.
+
+## Documentation
+
+- [API overview and workflows](BLOCO/docs/api.md)
+- [Backend architecture](BLOCO/docs/architecture.md)
+- [Technical decisions](BLOCO/docs/decisions.md)
+- [TACO catalog and import](BLOCO/docs/taco-import.md)
+
+The linked technical documents are currently available in Portuguese.
