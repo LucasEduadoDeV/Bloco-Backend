@@ -76,3 +76,5 @@ Built with **Java 21**, **Spring Boot**, **Spring Security**,
 - [TACO catalog and import](BLOCO/docs/taco-import.md)
 
 The linked technical documents are currently available in Portuguese.
+
+**WORK IN PROGRESS**
