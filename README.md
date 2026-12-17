@@ -33,3 +33,6 @@ Construído com **Java 21**, **Spring Boot**, **Spring Security**,
 - [Arquitetura do backend](BLOCO/docs/architecture.md)
 - [Decisões técnicas](BLOCO/docs/decisions.md)
 - [Catálogo e importação TACO](BLOCO/docs/taco-import.md)
+
+---------------------------------------------------------
+PROJETO EM CONSTRUÇÃO
